@@ -70,7 +70,7 @@ Scarica `index.html` e aprilo in un browser; non richiede server né internet. I
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`.
+Apache-2.0 — vedi il file `LICENSE`.
 
 ## Autore
 

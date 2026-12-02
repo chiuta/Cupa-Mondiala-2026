@@ -70,7 +70,7 @@ Descarregue `index.html` e abra-o num navegador; não precisa de servidor nem de
 
 ## Licença
 
-MIT — ver o ficheiro `LICENSE`.
+Apache-2.0 — ver o ficheiro `LICENSE`.
 
 ## Autor
 

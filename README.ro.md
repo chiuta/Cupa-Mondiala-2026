@@ -79,7 +79,7 @@ Descarcă `index.html` și deschide-l în browser; nu are nevoie de server sau d
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`.
+Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Autor
 
