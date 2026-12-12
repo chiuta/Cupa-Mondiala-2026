@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "cupa-mondiala-2026",
   "name": "Simulator Cupa Mondială 2026 (neoficial)",
-  "version": "8.4.4",
-  "updated": "2026-11-30",
+  "version": "8.4.5",
+  "updated": "2026-12-13",
   "description": "Simulator fictiv și neoficial al Cupei Mondiale 2026: 48 de echipe, 104 meciuri, rezultate generate aleatoriu. Nu sunt rezultate reale, nu sunt pronosticuri. Neafiliat FIFA.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "cupa-mondiala-2026.v7_presets",
     "cupa-mondiala-2026.v7_strengths"
   ],
-  "sizeBytes": 912372,
-  "sha256": "d23629d575a807c5e453058299baa6f3fb45b74613cc40dfda87a505b309471b",
+  "sizeBytes": 913684,
+  "sha256": "9e4de01d18a493bd21847fc5e91cb1aa3f285de852203d40f8d5f1dea81156be",
   "csp": {
     "present": true,
     "directives": {
