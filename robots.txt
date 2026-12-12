@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cupa-mondiala-2026.chiuta.ro/sitemap.xml
