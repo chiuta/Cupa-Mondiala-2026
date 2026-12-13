@@ -1,5 +1,10 @@
 # Jurnal de modificări — Simulator Cupa Mondială 2026
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: suport pentru culori forțate (Windows High Contrast) — fila activă și barele de progres folosesc `Highlight`, iar clasamentul distinge calificările prin stilul liniei (continuă/dublă/punctată/întreruptă), nu doar prin culoare; animațiile de faze și ferestre se opresc la «reduce motion».
+- Teste: `tests/forced-colors.test.mjs`.
+
 ## 8.4.5 — 2026-12-13
 
 - SEO: `canonical`, Open Graph, Twitter Card, JSON-LD `WebApplication`, `robots.txt` și `sitemap.xml`.
