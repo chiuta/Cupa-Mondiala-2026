@@ -19,13 +19,13 @@
     "cupa-mondiala-2026.v7_presets",
     "cupa-mondiala-2026.v7_strengths"
   ],
-  "sizeBytes": 946211,
-  "sha256": "4987b78b81a5d85a7d2675e32bdef26e5cea14e7a6a1376a7ed927a9c2bab8ea",
+  "sizeBytes": 948649,
+  "sha256": "fd4adcbc05bbdf67e7c98a2b36ee0e47782137eaaf3f8c437184994d6dd3b6bb",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "'none'",
